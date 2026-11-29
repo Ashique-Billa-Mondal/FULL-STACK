@@ -1,8 +1,6 @@
 # FULL-STACK
 # The BCA — Restaurant Reservation & Table Management System
 
-A beginner-friendly React application for managing restaurant reservations and table availability. This project is based on the requirements in **Project 9.docx**.
-
 ## Features
 
 - Dashboard with reservation, guest and table summaries.
