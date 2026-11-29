@@ -1,5 +1,5 @@
 # FULL-STACK
-# The Bistro — Restaurant Reservation & Table Management System
+# The BCA — Restaurant Reservation & Table Management System
 
 A beginner-friendly React application for managing restaurant reservations and table availability. This project is based on the requirements in **Project 9.docx**.
 
